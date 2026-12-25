@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 28 152 126">
+  <style>
+    .m-stroke { stroke: #064E3B; }
+    .k-stroke { stroke: #10B981; }
+    @media (prefers-color-scheme: dark) {
+      .m-stroke { stroke: #FFFFFF; }
+      .k-stroke { stroke: #34D399; }
+    }
+  </style>
+  <path
+    class="m-stroke"
+    d="M34 134 L34 48 L72 96 L110 48 L110 134"
+    fill="none"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    class="k-stroke"
+    d="M148 52 L116 90 L148 132"
+    fill="none"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

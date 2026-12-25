@@ -1,0 +1,84 @@
+:root {
+  /* Official 4-Color Gradient Tokens */
+  --mw-violet-start: #6366f1;
+  --mw-violet-mid: #9333ea;
+  --mw-violet-end: #c026d3;
+  --mw-coral-start: #ff8a3d;
+  --mw-coral-mid: #ff5a36;
+  --mw-coral-end: #e11d48;
+  --mw-teal-start: #2dd4bf;
+  --mw-teal-mid: #00b894;
+  --mw-teal-end: #0f766e;
+  --mw-amber-start: #facc15;
+  --mw-amber-mid: #f59e0b;
+  --mw-amber-end: #ea580c;
+
+  --grad-violet: linear-gradient(135deg, var(--mw-violet-start), var(--mw-violet-mid), var(--mw-violet-end));
+  --grad-coral: linear-gradient(135deg, var(--mw-coral-start), var(--mw-coral-mid), var(--mw-coral-end));
+  --grad-teal: linear-gradient(135deg, var(--mw-teal-start), var(--mw-teal-mid), var(--mw-teal-end));
+  --grad-amber: linear-gradient(135deg, var(--mw-amber-start), var(--mw-amber-mid), var(--mw-amber-end));
+  --grad-brand-text: linear-gradient(90deg, var(--mw-violet-mid), var(--mw-coral-mid));
+  --grad-works-text: linear-gradient(90deg, var(--mw-teal-mid), var(--mw-amber-mid));
+
+  /* Neutrals */
+  --bg-page: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-muted: #f1f5f9;
+  --bg-glass: rgba(255, 255, 255, 0.86);
+  --surface-card: #ffffff;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --ink-inverse: #ffffff;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 14px 34px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.12);
+
+  /* Layout */
+  --container-max: 1200px;
+  --nav-height: 76px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 560ms;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-page: #070b14;
+  --bg-subtle: #0d1424;
+  --bg-muted: #172033;
+  --bg-glass: rgba(7, 11, 20, 0.86);
+  --surface-card: #11192c;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.3);
+
+  --ink-primary: #f8fafc;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-inverse: #ffffff;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 26px 64px rgba(0, 0, 0, 0.56);
+}
