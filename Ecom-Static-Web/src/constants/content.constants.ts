@@ -83,7 +83,7 @@ export const GALLERY_ITEMS: readonly GalleryItem[] = [
     title: 'Real-Time Inventory Control',
     category: 'Stock & Warehousing',
     imageUrl:
-      'https://images.unsplash.com/photo-1553413077-190dd3c8310d?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&w=900&q=80',
     alt: 'Structured inventory racking and parcel boxes ready for dispatch',
     accent: 'teal',
   },
